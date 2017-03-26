@@ -5,3 +5,13 @@
    The ultrasonic sensors will be on the left and front sides of the robot. The robot will operate under the strategy of the left-hand rule. It will be turning left if there’s nothing detected to the left of the car. If the robot detects both the left and front side, then it will perform a 90-degree right turn. If there is something to the left but not in front, it will continue going forward. 
 
    There will be several different scenarios to test to ensure a working prototype. We will make the maze out of materials like cardboard, books, etc. 
+
+# Contribution distribution
+
+Ben Wong - Pressure sensor, bluetooth, LCD
+
+Dai Hong Zheng - Implementing movement algorithm for the robot
+
+David Wang - Ultrasonic sensor implementation and help Ben
+
+Everyone - Maze design, financial aid, robot assembly
