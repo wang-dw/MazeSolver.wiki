@@ -1,5 +1,7 @@
 [Prototype Uno](https://youtu.be/wPj0WAjilQM)
 
+[Timer With FSR Demo](https://youtu.be/qvVng2NqM2c)
+
 [Left Hand Rule Demo](https://youtu.be/62LOWf2tqaw)
 
 [Right Hand Rule Demo](https://youtu.be/m7xw-EXqjtw)
